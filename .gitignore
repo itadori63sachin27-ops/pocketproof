@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+
+# Environment secrets — NEVER commit these
+.env
+.env.local
+.env.*.local
+.env.production
+
+# Keep example env template
+!.env.example
+
+# Android build outputs (built by CI, not committed)
+android/app/build/
+android/.gradle/
+android/build/
+
+# Release signing key — NEVER commit
+*.jks
+*.keystore
+
+# IDE / OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Vitest coverage
+coverage/
